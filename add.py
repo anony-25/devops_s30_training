@@ -7,3 +7,7 @@ if __name__ == "__main__":
     b = int(input("Enter second number: "))
 
     print("Addition:", add(a, b))
+
+
+def multiply(a, b):
+    return a * b
